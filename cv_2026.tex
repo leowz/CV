@@ -1,0 +1,91 @@
+%----------------------------------------------------------------------------------------
+% Weng ZHANG — CV, December 2026
+% Same template as cv_1 (res.cls, latextemplates.com "Long Professional CV").
+% Compile with XeLaTeX (fontspec):  xelatex cv_2026.tex   or   tectonic cv_2026.tex
+%----------------------------------------------------------------------------------------
+
+\documentclass[10pt]{res}
+
+\usepackage{helvet} % as in cv_1
+\usepackage{fontspec} % as in cv_1: Latin Modern, accents (École)
+\usepackage[hidelinks]{hyperref}
+
+\newsectionwidth{0pt}
+\addtolength{\topmargin}{-0.3in}\addtolength{\textheight}{0.7in} % one page
+
+\begin{document}
+
+\name{WENG ZHANG \\ }
+
+\vspace{8pt}
+
+% TODO(Weng): check the phone number and the e-mail you want on the CV.
+\address{{\bf } \\ linkedin.com/in/leoweng \\ github.com/leowz} % left
+\address{{\bf } \\ +33(0)750291944 \\ weng.zhang@icloud.com} % right
+
+\begin{resume}
+
+%----------------------------------------------------------------------------------------
+\section{\centerline{PROFILE}}
+\vspace{8pt}
+
+Full stack software engineer with eight years at Jolt Capital, building and running its
+proprietary, data-driven investment platform end to end: React front ends, a serverless
+Node.js/TypeScript back end on AWS, a Neo4j knowledge graph of companies and investors,
+and AI features built on large language models.
+
+%----------------------------------------------------------------------------------------
+\section{\centerline{PROFESSIONAL EXPERIENCE}}
+\vspace{8pt}
+
+{\sl Full Stack / AI Software Engineer, Jolt Capital, Paris} \hfill May 2018 -- Present
+\begin{itemize} \itemsep -2pt
+\item Key words: TypeScript, React, Node.js, AWS Lambda, Neo4j, Sinequa, Typesense, LLMs
+\item Develop and maintain Ninja, Jolt Capital's investment platform used by the deal teams:
+      web app, mobile app, back end and data pipelines (about 8,000 commits since 2019).
+\item Company intelligence: financials and funding rounds, subsidiaries derived from
+      acquisitions, stock prices with Yahoo Finance symbol mapping, patents export, HR data.
+\item Documents and search: document Library and Advanced Search across Neo4j, Sinequa and
+      Typesense; server-side document preparation; profile CV and coverage (2026).
+\item AI and data collection: LLM assistant (Blaise) features, background agents, web page
+      reader (Defuddle, ScrapingBee), data scraping and enrichment from external providers.
+\item Engineering and operations: CI on GitHub Actions, production deploys and Lambda upgrades (Node.js 24),
+      data migrations on the production graph with dry runs, backups and read-backs.
+\end{itemize}
+
+{\sl Lead Mobile Developer, Fitle, Paris} \hfill Feb. 2017 -- Aug. 2017
+\begin{itemize} \itemsep -2pt
+\item Key words: Swift, Objective-C, C++, OpenGL ES / GLKit, Python, Flask
+\item Fitle provides online clothing size recommendations from 3D body models.
+\item Lead developer of the iOS/Android app: architecture improvements, new features and
+      several App Store releases.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+\vspace{0.08in}
+\section{\centerline{EDUCATION}}
+\vspace{8pt}
+
+{\sl 42 Paris}, RNCP Level 6 certificate, Information Technology \hfill 2017 -- 2020\\
+L'École 42, Paris, France
+
+
+{\sl Master of Science}, Telecommunications Engineering and Networks \hfill 2015 -- 2017\\
+Le CNAM, School of Engineering (EICNAM), Paris, France
+
+{\sl Bachelor of Science}, Information Science and Engineering \hfill 2011 -- 2015\\
+Southeast University, School of Information Science and Engineering, Nanjing, China
+
+%----------------------------------------------------------------------------------------
+\vspace{0.08in}
+\section{\centerline{SKILLS}}
+\vspace{-5pt}
+\begin{center}
+Languages: TypeScript / JavaScript, Python, SQL, Cypher, C / C++, Swift / Objective-C, Java\\
+Web and back end: React, Vite, Node.js, AWS (Lambda, S3, DynamoDB), Serverless, Docker\\
+Data and tools: Neo4j, Sinequa, Typesense, Tableau, Git / GitHub Actions, Linux / macOS, \LaTeX\\
+Spoken: Chinese (native), French (DELF B2), English % TODO(Weng): adjust levels
+\end{center}
+
+\end{resume}
+\end{document}
