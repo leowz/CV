@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weng Zhang — CV</title>
+<meta name="description" content="Weng Zhang — Full stack / AI software engineer, Paris.">
+<style>
+  :root { --fg: #1d1d1f; --muted: #5f6368; --rule: #d0d0d0; --accent: #1a4f8b; --bg: #fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #e8e8e8; --muted: #a0a4a8; --rule: #3a3a3a; --accent: #7fb0ea; --bg: #121212; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 15px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 48px 28px 64px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { text-align: center; margin-bottom: 28px; }
+  h1 { font-size: 30px; letter-spacing: .12em; margin: 0 0 10px; font-weight: 600; }
+  .contact { color: var(--muted); display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; }
+  .pdf { display: inline-block; margin-top: 14px; font-size: 13px; padding: 5px 12px;
+         border: 1px solid var(--rule); border-radius: 4px; }
+  h2 { font-size: 13px; letter-spacing: .18em; text-align: center; font-weight: 600;
+       border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 34px 0 16px; }
+  .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .role { font-style: italic; }
+  .when { color: var(--muted); white-space: nowrap; }
+  .sub { color: var(--muted); }
+  .entry { margin-bottom: 18px; }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  li { margin: 2px 0; }
+  .skills { text-align: center; }
+  .skills p { margin: 3px 0; }
+  .skills b { font-weight: 600; }
+  @media print {
+    .pdf { display: none; }
+    main { padding: 0; }
+    body { font-size: 11pt; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>WENG ZHANG</h1>
+    <div class="contact">
+      <a href="https://www.linkedin.com/in/leoweng">linkedin.com/in/leoweng</a>
+      <a href="https://github.com/leowz">github.com/leowz</a>
+      <a href="tel:+33750291944">+33 (0)7 50 29 19 44</a>
+      <a href="mailto:weng.zhang@icloud.com">weng.zhang@icloud.com</a>
+    </div>
+    <a class="pdf" href="cv_2026.pdf">Download PDF</a>
+  </header>
+
+  <section>
+    <h2>PROFILE</h2>
+    <p>Full stack software engineer with eight years at Jolt Capital, building and running its
+    proprietary, data-driven investment platform end to end: React front ends, a serverless
+    Node.js/TypeScript back end on AWS, a Neo4j knowledge graph of companies and investors,
+    and AI features built on large language models.</p>
+  </section>
+
+  <section>
+    <h2>PROFESSIONAL EXPERIENCE</h2>
+    <div class="entry">
+      <div class="row"><span class="role">Full Stack / AI Software Engineer, Jolt Capital, Paris</span><span class="when">May 2018 – Present</span></div>
+      <ul>
+        <li>Key words: TypeScript, React, Node.js, AWS Lambda, Neo4j, Sinequa, Typesense, LLMs</li>
+        <li>Develop and maintain Ninja, Jolt Capital's investment platform used by the deal teams:
+            web app, mobile app, back end and data pipelines (about 8,000 commits since 2019).</li>
+        <li>Company intelligence: financials and funding rounds, subsidiaries derived from
+            acquisitions, stock prices with Yahoo Finance symbol mapping, patents export, HR data.</li>
+        <li>Documents and search: document Library and Advanced Search across Neo4j, Sinequa and
+            Typesense; server-side document preparation; profile CV and coverage (2026).</li>
+        <li>AI and data collection: LLM assistant (Blaise) features, background agents, web page
+            reader (Defuddle, ScrapingBee), data scraping and enrichment from external providers.</li>
+        <li>Engineering and operations: CI on GitHub Actions, production deploys and Lambda upgrades (Node.js 24),
+            data migrations on the production graph with dry runs, backups and read-backs.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><span class="role">Lead Mobile Developer, Fitle, Paris</span><span class="when">Feb. 2017 – Aug. 2017</span></div>
+      <ul>
+        <li>Key words: Swift, Objective-C, C++, OpenGL ES / GLKit, Python, Flask</li>
+        <li>Fitle provides online clothing size recommendations from 3D body models.</li>
+        <li>Lead developer of the iOS/Android app: architecture improvements, new features and
+            several App Store releases.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>EDUCATION</h2>
+    <div class="entry">
+      <div class="row"><span><span class="role">42 Paris</span>, RNCP Level 6 certificate, Information Technology</span><span class="when">2017 – 2020</span></div>
+      <div class="sub">L'École 42, Paris, France</div>
+    </div>
+    <div class="entry">
+      <div class="row"><span><span class="role">Master of Science</span>, Telecommunications Engineering and Networks</span><span class="when">2015 – 2017</span></div>
+      <div class="sub">Le CNAM, School of Engineering (EICNAM), Paris, France</div>
+    </div>
+    <div class="entry">
+      <div class="row"><span><span class="role">Bachelor of Science</span>, Information Science and Engineering</span><span class="when">2011 – 2015</span></div>
+      <div class="sub">Southeast University, School of Information Science and Engineering, Nanjing, China</div>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>SKILLS</h2>
+    <p><b>Languages:</b> TypeScript / JavaScript, Python, SQL, Cypher, C / C++, Swift / Objective-C, Java</p>
+    <p><b>Web and back end:</b> React, Vite, Node.js, AWS (Lambda, S3, DynamoDB), Serverless, Docker</p>
+    <p><b>Data and tools:</b> Neo4j, Sinequa, Typesense, Tableau, Git / GitHub Actions, Linux / macOS, LaTeX</p>
+    <p><b>Spoken:</b> Chinese (native), French (DELF B2), English</p>
+  </section>
+</main>
+</body>
+</html>
